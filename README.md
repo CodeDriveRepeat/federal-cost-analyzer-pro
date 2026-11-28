@@ -226,3 +226,5 @@ For questions or issues:
 ---
 
 **Remember**: This is a sample application for demonstration purposes. Always use official government systems for production work.
+
+[View this repository on GitDiagram](https://gitdiagram.com/CodeDriveRepeat/federal-cost-analyzer-pro)
